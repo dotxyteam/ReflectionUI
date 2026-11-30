@@ -1,10 +1,5 @@
-- ABstractEditorFormBuilder useless ???
 - implement for methods a default undo job that undo all the fields
 and allow to filter these undo fields 
-- add and allow to override:
-	. SwingRenderer#createPluginControl(...)
-	. SwingRenderer#createListControl(...)
-	. ...
 - add debug info:
 	. maybe use IDeriveInstance to display derivation tree, creation 
 	stack trace, ... from a DebugInformation window open using 
@@ -23,7 +18,6 @@ buffers are agnostically used for optimization. Note that if there
 were no buffer, the issue would not occur. This is then an optimization
 bug. The optimization should have taken this possibility into account.
 Check!
-- allow to specify a method parameter as being the current of its type
 - add a MosaicPreviewListPlugin
 - propose a customizations refactoring/cleaning tool that will:
 	. detect type/field/method/parameters/etc references that become invalid
